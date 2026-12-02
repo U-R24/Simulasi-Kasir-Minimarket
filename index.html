@@ -199,10 +199,10 @@
 
           <div class="grid grid-cols-2 gap-1.5 pt-1">
             <button id="btnForceSmile" onclick="triggerForcedSmile()" class="pixel-btn bg-[#ffcb3d] hover:bg-[#ffd666] text-[#1f1908] font-bold text-xs sm:text-sm py-1.5 px-1 text-center leading-tight">
-              😊 ATUR EKSPRESI
+              ATUR EKSPRESI
             </button>
             <button id="btnDrinkWater" onclick="takeQuickSip()" class="pixel-btn bg-[#52b788] hover:bg-[#68c99b] text-[#0b2619] font-bold text-xs sm:text-sm py-1.5 px-1 text-center leading-tight">
-              🥤 MINUM AIR
+              MINUM AIR
             </button>
           </div>
         </div>
@@ -2242,33 +2242,33 @@
       const expr = state.expression;
 
       if (expr === 'couple_blush') {
-        badge.textContent = 'Salting Ngeblush!! 😳';
+        badge.textContent = 'Salting Ngeblush!!';
         badge.style.backgroundColor = '#e63963';
         badge.style.color = '#ffffff';
       } else if (expr === 'phone_peek') {
-        badge.textContent = 'Cek HP Diam-Diam 📱';
+        badge.textContent = 'Cek HP Diam-Diam';
         badge.style.backgroundColor = '#3b4252';
         badge.style.color = '#eceff4';
       } else if (expr === 'phone_blush' || expr === 'phone_look_left' || expr === 'phone_look_right') {
-        badge.textContent = 'Ngeblush Panik!! 😳';
+        badge.textContent = 'Ngeblush Panik!!';
         badge.style.backgroundColor = '#e63963';
         badge.style.color = '#ffffff';
       } else if (expr === 'phone_hide') {
-        badge.textContent = 'Ngumpetin HP... 💦';
+        badge.textContent = 'Ngumpetin HP...';
         badge.style.backgroundColor = '#4a4e69';
         badge.style.color = '#ffffff';
       } else if (expr === 'phone_ekhem') {
-        badge.textContent = '*Ekhem!* (Salting) 🫣';
+        badge.textContent = '*Ekhem!* (Salting)';
         badge.style.backgroundColor = '#d97706';
         badge.style.color = '#ffffff';
       } else if (state.forcedSmileTimer > 0) {
         state.expression = 'forced_smile';
-        badge.textContent = 'Senyum Paksa 😅';
+        badge.textContent = 'Senyum Paksa';
         badge.style.backgroundColor = '#d99b16';
         badge.style.color = '#1a1404';
       } else if (state.cashierPatience <= 0) {
         state.expression = 'jutek';
-        badge.textContent = 'Jutek / Cat Glare 😾';
+        badge.textContent = 'Jutek / Cat Glare';
         badge.style.backgroundColor = '#9b111e';
         badge.style.color = '#ffffff';
       } else {
